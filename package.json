@@ -11,7 +11,6 @@
     "type": "git",
     "url": "git+https://github.com/cssandstuff/kuaka.git"
   },
-  
   "keywords": [],
   "author": "",
   "license": "ISC",
@@ -19,8 +18,11 @@
     "url": "https://github.com/cssandstuff/kuaka/issues"
   },
   "homepage": "https://github.com/cssandstuff/kuaka#readme",
+  "engines": {
+    "node": "24.x"
+  },
   "dependencies": {
-    "@tinacms/cli": "^1.5.46",
-    "tinacms": "^1.5.46"
+    "@tinacms/cli": "^4.0.7",
+    "tinacms": "^3.15.4"
   }
 }
