@@ -8,7 +8,7 @@ menu:
     weight: 2
 title: 翻訳料金
 seotitle: 翻訳料金
-seodescription: メールまたはお電話にて、お気軽にお見積もりをお問い合わせください。
+seodescription: 日英翻訳料金
 bg: /uploads/2017/12/14/Ruapehu 2006_07110044.JPG
 ---
 
