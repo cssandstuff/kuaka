@@ -7,8 +7,8 @@ menu:
   main:
     weight: 7
 title: Contact
-seotitle: Contact Liz Sekizaki
-seodescription: Contact details for Elizabeth Sekizaki of Kuaka Translations
+seotitle: Contact Elizabeth Sekizaki
+seodescription: Email info@kuakatranslations.co.nz
 bg: /images/fuji.jpg
 ---
 
