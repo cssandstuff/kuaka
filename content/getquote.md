@@ -8,7 +8,7 @@ menu:
     weight: 8
 title: Get a Quote
 seotitle: Get a Translation Quote
-seodescription: Email Elizabeth Sekizaki to get a quote on translations from Japanese to English
+seodescription: Email info@kuakatranslations.co.nz to get a quote on translations from Japanese to English
 bg: /uploads/2021/03/15/20210221_glen-eden-station-3.jpg
 ---
 
