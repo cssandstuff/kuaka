@@ -7,12 +7,12 @@ menu:
   main:
     weight: 8
 title: Get a Quote
-seotitle: Get a Tranlsation Quote
-seodescription: Email Elizabeth Sekizaki to get a quote on tranlations from Japanese to English
+seotitle: Get a Translation Quote
+seodescription: Email Elizabeth Sekizaki to get a quote on translations from Japanese to English
 bg: /uploads/2021/03/15/20210221_glen-eden-station-3.jpg
 ---
 
-# Please email for a quote 
+# Please email for a quote
 
 * Attach the document to be translated (if it is a driver’s licence, then both sides)
 * Include any other relevant information such as sections to be translated, or purpose of the translation
