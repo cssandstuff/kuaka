@@ -8,7 +8,7 @@ menu:
     weight: 3
 title: お問い合わせ
 seotitle: お問い合わせ
-seodescription: Contact details for Elizabeth Sekizaki of Kuaka Translations
+seodescription: お問い合わせは　info@kuakatranslations.co.nz までお願いいたします。
 bg: /images/waiheke.jpg
 ---
 
